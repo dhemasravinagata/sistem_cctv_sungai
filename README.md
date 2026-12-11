@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart River Monitor (Demo EWS Banjir Kota Bandar Lampung)
 
 Prototipe aplikasi web berbasis **PHP 8+ native (PDO + MySQL + Bootstrap 5 + Leaflet.js)** yang merepresentasikan *Application Layer* pada laporan *Analisis Kota Cerdas: Analisis Permasalahan Pembuangan Sampah di DAS dan Belum Terintegrasinya Sistem Peringatan Dini Banjir Berbasis CCTV "Seribu Wajah" di Kota Bandar Lampung*.
@@ -134,3 +135,6 @@ Jika portal sumber tidak dapat dihubungi, aplikasi memakai data SVG demo lokal d
 4. **Pelaporan Warga**:
    - Login sebagai warga → buka `Lapor` → kirim laporan dengan foto (< 2 MB, JPG/PNG/WEBP).
    - Login sebagai admin → buka `Laporan` → ubah status menjadi `Diverifikasi` / `Ditangani`.
+=======
+# sistem_cctv_sungai
+>>>>>>> 75d3b03fb9cb7db1c4293466969e18ae9017649a
